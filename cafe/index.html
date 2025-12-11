@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mausam Tiruwa - Employability Skills Log</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Roboto,Arial;background:#ffffff;color:#222;line-height:1.7;padding:0;margin:0}
+
+    /* Modern website container */
+    .site{max-width:1100px;margin:0 auto;background:#ffffff}
+
+    /* HEADER */
+    header{
+      padding:40px 40px 30px;
+      background:#0a3d62;
+      color:#fff;
+      border-bottom:4px solid #0c5fa8;
+    }
+    header h1{font-size:32px;font-weight:700;margin-bottom:6px}
+    header p{opacity:0.9;font-size:15px}
+
+    nav{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+    .nav-link{
+      padding:10px 14px;
+      border-radius:6px;
+      background:#ffffff22;
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+      transition:0.3s;
+    }
+    .nav-link:hover{background:#ffffff44}
+
+    /* MAIN CONTENT */
+    main{padding:40px 40px 20px}
+    section{margin-bottom:50px}
+    h2{font-size:24px;margin-bottom:14px;color:#0a3d62;border-left:4px solid #0c5fa8;padding-left:10px;}
+    section p{font-size:15px;color:#444;margin-bottom:18px;max-width:900px}
+
+    /* Evidence cards */
+    .evidence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:#f7f9fc;border-radius:10px;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,0.06);border:1px solid #e2e8f0}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;background:#dbe4f0}
+    .caption{font-weight:600;color:#0c406e;font-size:15px;margin-top:6px}
+    .meta{font-size:13px;color:#666}
+
+    /* Reflection box */
+    .reflection{background:#eaf4ff;border-left:5px solid #0c5fa8;padding:18px;border-radius:6px;font-size:15px;color:#123}
+
+    /* Footer */
+    footer{padding:20px 40px;background:#0a3d62;color:#fff;font-size:14px;margin-top:20px;border-top:4px solid #0c5fa8;}
+
+    .btn{display:inline-block;padding:8px 14px;border-radius:6px;background:#0c5fa8;color:#fff;text-decoration:none;font-weight:600}
+
+    /* Modal viewer */
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,0.7);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+    .modal img{max-width:90%;border-radius:10px}
+    .close{position:absolute;top:20px;right:20px;background:#fff;padding:6px 10px;border-radius:8px;cursor:pointer}
+
+    /* Animations */
+    .fade-in{opacity:0;transform:translateY(20px);animation:fadeInUp 0.8s ease forwards}
+    @keyframes fadeInUp{to{opacity:1;transform:translateY(0)}}
+
+    .card{transition:0.3s ease}
+    .card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,0.12)}
+
+    /* Responsive Improvements */
+    @media(max-width:900px){
+      header{padding:30px 24px}
+      main{padding:30px 24px}
+      nav{gap:6px}
+      .nav-link{padding:8px 10px;font-size:13px}
+      h1{font-size:26px}
+      h2{font-size:20px}
+    }
+    @media(max-width:600px){
+      header{text-align:center}
+      nav{justify-content:center}
+      .site{margin:0}
+      body{padding:0}
+    }
+</style>
+</head>
+<body>
+  <div class="site" role="document">
+    <header>
+      <h1>Mausam Tiruwa – Employability Skills Log</h1>
+      <p>Evidence-based digital portfolio for the Operations & Project Management module (RainyDay Café project).</p>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#intro">Intro</a>
+        <a class="nav-link" href="#teamwork">Teamwork</a>
+        <a class="nav-link" href="#communication">Communication</a>
+        <a class="nav-link" href="#problemsolving">Problem Solving</a>
+        <a class="nav-link" href="#projectmanagement">Project Management</a>
+        <a class="nav-link" href="#digital">Digital Skills</a>
+        <a class="nav-link" href="#reflection">Reflection</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- INTRO -->
+      <section id="intro" aria-labelledby="intro-heading">
+        <h2 id="intro-heading">Introduction</h2>
+        <p>Hello — I am <strong>Mausam Tiruwa</strong>. This site is an Employability Skills Log (ESL) that documents the employability skills I developed while working on the RainyDay Café operations project. It contains evidence and short reflections for teamwork, communication, problem-solving, project management, and digital skills. Replace placeholders with real images and files where necessary.</p>
+        <p>Course: <strong>Operations & Project Management (BSM24105)</strong> — Module assessment requirement: Task 3 (Employability Skills Log).</p>
+      </section>
+
+      <!-- COMMUNICATION -->
+      <section id="communication" aria-labelledby="communication-heading">
+        <h2 id="communication-heading">Communication</h2>
+        <p>I practised professional communication through the Task 2 presentation, written reports, and team discussions. Evidence below includes the presentation slides and feedback placeholders.</p>
+        <div class="evidence-grid">
+          <div class="card">
+            <img src="ppt1.png" alt="Placeholder for presentation slides" data-full="placeholder-presentation.png">
+            <div class="caption">Task 2 Presentation Slides</div>
+            <div class="meta">Upload your slide deck (PDF or screenshots)</div>
+          </div>
+          <div class="card">
+            <img src="com2.png" alt="Placeholder for feedback" data-full="placeholder-feedback.png">
+            <div class="caption">Report Writing</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROBLEM-SOLVING -->
+      <section id="problemsolving" aria-labelledby="problemsolving-heading">
+        <h2 id="problemsolving-heading">Problem Solving</h2>
+        <p>This section shows how I analysed operational issues and proposed practical solutions for RainyDay Café (layout redesign, token system, self-service heating). Evidence below should be replaced with your diagrams and notes.</p>
+        <div class="evidence-grid">
+          <div class="card">
+            <img src="p1.png" alt="Placeholder for issues analysis" data-full="placeholder-issues.png">
+            <div class="caption">Operational issue analysis</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECT MANAGEMENT -->
+      <section id="projectmanagement" aria-labelledby="projectmanagement-heading">
+        <h2 id="projectmanagement-heading">Project Management</h2>
+        <p>Evidence of practical project management: WBS, Gantt chart, RACI matrix, schedule and budget. Replace the placeholders below with your real files or screenshots.</p>
+        <div class="evidence-grid">
+          <div class="card">
+            <img src="pm1.png" alt="Placeholder for WBS" data-full="placeholder-wbs.png">
+            <div class="caption">Work Breakdown Structure (WBS)</div>
+          </div>
+          <div class="card">
+            <img src="pm2.png" alt="Placeholder for Gantt chart" data-full="placeholder-gantt.png">
+            <div class="caption">Gantt Chart / Project schedule</div>
+          </div>
+          <div class="card">
+            <img src="pm3.png" alt="Placeholder for RACI matrix" data-full="placeholder-raci.png">
+            <div class="caption">RACI Matrix</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIGITAL SKILLS -->
+      <section id="digital" aria-labelledby="digital-heading">
+        <h2 id="digital-heading">Digital Skills</h2>
+        <p>Examples of digital skills: creating slides, editing documents, using Trello/Notion for planning, and online research. Add screenshots below to demonstrate these skills.</p>
+        <div class="evidence-grid">
+          <div class="card">
+            <img src="d1.png" alt="Placeholder for powerpoint usage" data-full="placeholder-powerpoint.png">
+            <div class="caption">PowerPoint / Canva screenshots</div>
+          </div>
+          <div class="card">
+            <img src="d2.png" alt="Placeholder for planning tools" data-full="placeholder-tools.png">
+            <div class="caption">ESL webpage</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>Mausam Tiruwa — BSM24105 | Operations & Project Management</div>
+
+      </div>
+    </footer>
+  </div>
+
+  <!-- Image modal viewer -->
+  <div class="modal" id="modal" role="dialog" aria-hidden="true">
+    <div class="close" id="closeModal">✕</div>
+    <div class="inner"><img id="modalImg" src="" alt="Expanded evidence image"></div>
+  </div>
+
+  <script>
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a.nav-link').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href');
+        document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    // Modal for image preview
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const closeModal = document.getElementById('closeModal');
+
+    document.querySelectorAll('.card img').forEach(img=>{
+      img.style.cursor = 'pointer';
+      img.addEventListener('click', ()=>{
+        modalImg.src = img.dataset.full || img.src;
+        modal.style.display = 'flex';
+        modal.setAttribute('aria-hidden','false');
+      });
+    });
+    closeModal.addEventListener('click', ()=>{
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden','true');
+      modalImg.src = '';
+    });
+    modal.addEventListener('click', e=>{ if(e.target===modal) { modal.style.display='none'; modal.setAttribute('aria-hidden','true'); modalImg.src=''; } });
+
+  </script>
+</body>
+</html>
